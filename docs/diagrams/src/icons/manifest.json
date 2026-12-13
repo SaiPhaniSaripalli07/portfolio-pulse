@@ -1,0 +1,64 @@
+{
+  "react": {
+    "source": "svgl",
+    "url": "https://svgl.app/library/react_light.svg",
+    "file": "react.svg",
+    "bytes": 6534,
+    "dark_file": "react_dark.svg",
+    "dark_url": "https://svgl.app/library/react_dark.svg"
+  },
+  "fastapi": {
+    "source": "svgl",
+    "url": "https://svgl.app/library/fastapi.svg",
+    "file": "fastapi.svg",
+    "bytes": 280
+  },
+  "sqlite": {
+    "source": "svgl",
+    "url": "https://svgl.app/library/sqlite.svg",
+    "file": "sqlite.svg",
+    "bytes": 3646
+  },
+  "python": {
+    "source": "svgl",
+    "url": "https://svgl.app/library/python.svg",
+    "file": "python.svg",
+    "bytes": 1126
+  },
+  "huggingface": {
+    "source": "devicon",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/huggingface/huggingface-original.svg",
+    "file": "huggingface.svg",
+    "bytes": 19022
+  },
+  "groq": {
+    "source": "svgl",
+    "url": "https://svgl.app/library/groq.svg",
+    "file": "groq.svg",
+    "bytes": 1180
+  },
+  "search": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/search.svg",
+    "file": "search.svg",
+    "bytes": 349
+  },
+  "guard": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/shield-check.svg",
+    "file": "guard.svg",
+    "bytes": 495
+  },
+  "pdf": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/file-text.svg",
+    "file": "pdf.svg",
+    "bytes": 521
+  },
+  "chunk": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/scissors.svg",
+    "file": "chunk.svg",
+    "bytes": 447
+  }
+}

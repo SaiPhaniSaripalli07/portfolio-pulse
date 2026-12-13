@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+node_modules/
+dist/
+data/contracts.db
+.DS_Store
+
+# Confidential requirements document - keep out of the repo
+UC07.1*.pdf
+*.tsbuildinfo
