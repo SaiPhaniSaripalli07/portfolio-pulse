@@ -4,6 +4,8 @@ An **advanced RAG** assistant that answers questions about a contract portfolio 
 
 ![App screenshot: a question about liability caps answered with four cited clauses, a confidence badge, timings and the evidence panel](docs/screenshots/app.png)
 
+> **Project phases:** Phase 1, the working demo, is complete: see [docs/phase-1](docs/phase-1/README.md) for the snapshot, [project state](docs/phase-1/PROJECT-STATE.md) and [concepts](docs/phase-1/concepts/index.md). Phase 2, production-ready, is next: see the [kickoff](docs/phase-1/PHASE-2-KICKOFF.md).
+
 ## Highlights
 
 - **Clause-aware chunking:** contract PDFs are split on their numbered structure (`7.`, `7.1`, `ARTICLE 7`), so each chunk is a complete clause with its contract, section and page.
